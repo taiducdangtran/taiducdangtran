@@ -23,10 +23,17 @@ Website: [deerwp.com](https://www.deerwp.com/en) · [Demo](https://demo.deerwp.c
 | [capcut-mcp](https://github.com/taiducdangtran/capcut-mcp) | CapCut on macOS, by editing draft files | Uses [capcut-cli](https://github.com/renezander030/capcut-cli) |
 | [davinci-resolve-mcp-pro](https://github.com/taiducdangtran/davinci-resolve-mcp-pro) | DaVinci Resolve | Fork of [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) with added tools |
 
+## Other tools
+
+| Repository | What it is |
+| --- | --- |
+| [telegram-jira-bot](https://github.com/taiducdangtran/telegram-jira-bot) | A Telegram bot on Cloudflare Workers that turns Vietnamese messages into Jira issues and sends reminders |
+| [notebooklm-mcp-setup](https://github.com/taiducdangtran/notebooklm-mcp-setup) | Setup guide, in Vietnamese, for connecting Claude Code to Google NotebookLM through the `notebooklm-mcp` package |
+
 ## Tiếng Việt
 
 Tôi là Trần Đăng Đức Tài, người sáng lập [DeerWP](https://www.deerwp.com), nền tảng website bán hàng cài trên máy chủ của chủ shop, gồm trang bán hàng, Page Builder kéo-thả và admin trong một hệ thống. Cổng MCP cho phép Claude, ChatGPT, Cursor làm việc trong admin bằng đúng role của người đăng nhập.
 
-Tôi cũng duy trì các MCP server để trợ lý AI điều khiển After Effects, Premiere Pro, CapCut và DaVinci Resolve; nguồn gốc từng dự án ghi ở bảng trên.
+Tôi cũng duy trì các MCP server để trợ lý AI điều khiển After Effects, Premiere Pro, CapCut và DaVinci Resolve; nguồn gốc từng dự án ghi ở bảng trên. Ngoài ra có bot Telegram ghi việc vào Jira bằng tiếng Việt và hướng dẫn kết nối Claude Code với NotebookLM.
 
 [Tài liệu DeerWP tiếng Việt](https://github.com/DeerWP/docs/blob/main/vi/tong-quan.md) · [Bảng giá](https://www.deerwp.com/pricing) · [Liên hệ](https://www.deerwp.com/contact)
